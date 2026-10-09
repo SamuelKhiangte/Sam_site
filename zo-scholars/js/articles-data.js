@@ -12,6 +12,14 @@
 
 const ZO_ARTICLES = [
   {
+    id: "navier-stokes",
+    date: "2026-09-25",
+    label: "Video",
+    title: "Navier Stokes equation hi kan lo hre tawh ngai em?",
+    author: "Samuel Zomawia Khiangte",
+    videoUrl: "https://www.youtube.com/watch?v=6BDPefw6Fjc"
+  },
+  {
     id: "entropy",
     date: "2026-08-11",
     label: "Article",

@@ -83,64 +83,101 @@
       }
     }
 
-    if (item.recording) {
-      var recBlock = document.createElement('div');
-      recBlock.className = 'event-recording';
-      recBlock.style.marginTop = '18px';
+    if (item.poster || item.recording) {
+      var mediaContainer = document.createElement('div');
+      mediaContainer.className = 'event-media-grid';
 
-      var recHeader = document.createElement('div');
-      recHeader.style.display = 'flex';
-      recHeader.style.alignItems = 'center';
-      recHeader.style.flexWrap = 'wrap';
-      recHeader.style.gap = '8px';
-      recHeader.style.marginBottom = '12px';
+      if (item.poster) {
+        var posterWrap = document.createElement('div');
+        posterWrap.className = 'event-poster-box';
 
-      var recLabel = document.createElement('strong');
-      recLabel.textContent = 'Recording:';
-      recLabel.style.fontSize = '0.92rem';
-      recLabel.style.color = 'var(--blue-900)';
-      recHeader.appendChild(recLabel);
+        var posterLabel = document.createElement('strong');
+        posterLabel.className = 'media-box-label';
+        posterLabel.textContent = 'Session Poster:';
+        posterWrap.appendChild(posterLabel);
 
-      var recA = document.createElement('a');
-      recA.href = item.recording;
-      recA.target = '_blank';
-      recA.rel = 'noopener noreferrer';
-      recA.style.color = 'var(--blue-700)';
-      recA.style.textDecoration = 'underline';
-      recA.style.wordBreak = 'break-all';
-      recA.style.fontSize = '0.92rem';
-      recA.textContent = item.recording;
-      recHeader.appendChild(recA);
+        var posterLink = document.createElement('a');
+        posterLink.href = item.poster;
+        posterLink.target = '_blank';
+        posterLink.rel = 'noopener noreferrer';
+        posterLink.className = 'event-poster-thumb';
+        posterLink.title = 'Click to view full poster';
 
-      recBlock.appendChild(recHeader);
+        var posterImg = document.createElement('img');
+        posterImg.src = item.poster;
+        posterImg.alt = (item.title || 'Event') + ' - Poster';
+        posterImg.loading = 'lazy';
+        posterLink.appendChild(posterImg);
 
-      var videoId = '';
-      if (item.recording.indexOf('youtu.be/') > -1) {
-        videoId = item.recording.split('youtu.be/')[1].split(/[?#]/)[0];
-      } else if (item.recording.indexOf('v=') > -1) {
-        videoId = item.recording.split('v=')[1].split('&')[0];
+        var badge = document.createElement('span');
+        badge.className = 'poster-badge';
+        badge.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14L21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> View poster';
+        posterLink.appendChild(badge);
+
+        posterWrap.appendChild(posterLink);
+        mediaContainer.appendChild(posterWrap);
       }
 
-      if (videoId) {
-        var videoLink = document.createElement('a');
-        videoLink.href = item.recording;
-        videoLink.target = '_blank';
-        videoLink.rel = 'noopener noreferrer';
-        videoLink.className = 'video-preview';
-        
-        var img = document.createElement('img');
-        img.src = 'https://img.youtube.com/vi/' + videoId + '/hqdefault.jpg';
-        img.alt = (item.title || 'Event') + ' - Recording';
-        videoLink.appendChild(img);
+      if (item.recording) {
+        var recBlock = document.createElement('div');
+        recBlock.className = 'event-recording-box';
 
-        var playBtn = document.createElement('div');
-        playBtn.className = 'video-play-btn';
-        videoLink.appendChild(playBtn);
+        var recHeader = document.createElement('div');
+        recHeader.style.display = 'flex';
+        recHeader.style.alignItems = 'center';
+        recHeader.style.flexWrap = 'wrap';
+        recHeader.style.gap = '8px';
+        recHeader.style.marginBottom = '8px';
 
-        recBlock.appendChild(videoLink);
+        var recLabel = document.createElement('strong');
+        recLabel.className = 'media-box-label';
+        recLabel.textContent = 'Recording:';
+        recHeader.appendChild(recLabel);
+
+        var recA = document.createElement('a');
+        recA.href = item.recording;
+        recA.target = '_blank';
+        recA.rel = 'noopener noreferrer';
+        recA.style.color = 'var(--blue-700)';
+        recA.style.textDecoration = 'underline';
+        recA.style.wordBreak = 'break-all';
+        recA.style.fontSize = '0.88rem';
+        recA.textContent = item.recording;
+        recHeader.appendChild(recA);
+
+        recBlock.appendChild(recHeader);
+
+        var videoId = '';
+        if (item.recording.indexOf('youtu.be/') > -1) {
+          videoId = item.recording.split('youtu.be/')[1].split(/[?#]/)[0];
+        } else if (item.recording.indexOf('v=') > -1) {
+          videoId = item.recording.split('v=')[1].split('&')[0];
+        }
+
+        if (videoId) {
+          var videoLink = document.createElement('a');
+          videoLink.href = item.recording;
+          videoLink.target = '_blank';
+          videoLink.rel = 'noopener noreferrer';
+          videoLink.className = 'video-preview';
+          videoLink.style.marginTop = '0';
+
+          var img = document.createElement('img');
+          img.src = 'https://img.youtube.com/vi/' + videoId + '/hqdefault.jpg';
+          img.alt = (item.title || 'Event') + ' - Recording';
+          videoLink.appendChild(img);
+
+          var playBtn = document.createElement('div');
+          playBtn.className = 'video-play-btn';
+          videoLink.appendChild(playBtn);
+
+          recBlock.appendChild(videoLink);
+        }
+
+        mediaContainer.appendChild(recBlock);
       }
 
-      body.appendChild(recBlock);
+      body.appendChild(mediaContainer);
     }
 
     if (item.link) {
