@@ -1,0 +1,382 @@
+/* Shahada Academic Theme Stylesheet (Bootstrap 5 overrides & custom layout) */
+
+:root,
+[data-bs-theme="light"] {
+  --bs-primary: #6f42c1;
+  --bs-primary-rgb: 111, 66, 193;
+  --bs-secondary: #9318AD;
+  --bs-secondary-rgb: 147, 24, 173;
+  --bs-body-secondary-bg: #fff3bf;
+  --bs-body-secondary-bg-rgb: 255, 243, 191;
+  --bs-body-tertiary-bg: #FFFCF0;
+  --bs-body-tertiary-bg-rgb: 255, 252, 240;
+  --bs-border-color: #eebefa;
+  --bs-link-color: #6f42c1;
+  --bs-link-color-rgb: 111, 66, 193;
+  --bs-link-hover-color: #59339d;
+  --bs-link-hover-color-rgb: 89, 51, 157;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #ffffff;
+  color: #212529;
+  overflow-x: clip;
+}
+
+/* Primary & Outline Primary Buttons matching Shahada #6f42c1 */
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #6f42c1;
+  --bs-btn-border-color: #6f42c1;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #5e37a6;
+  --bs-btn-hover-border-color: #59339d;
+  --bs-btn-focus-shadow-rgb: 111, 66, 193;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #59339d;
+  --bs-btn-active-border-color: #533093;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #6f42c1;
+  --bs-btn-border-color: #6f42c1;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #6f42c1;
+  --bs-btn-hover-border-color: #6f42c1;
+  --bs-btn-focus-shadow-rgb: 111, 66, 193;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #6f42c1;
+  --bs-btn-active-border-color: #6f42c1;
+}
+
+.bg-body-tertiary {
+  background-color: #FFFCF0 !important;
+}
+
+.bg-body-secondary {
+  background-color: #fff3bf !important;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #eebefa !important;
+}
+
+.border-top {
+  border-top: 1px solid #eebefa !important;
+}
+
+.border-shahada {
+  border: 1px solid #eebefa !important;
+}
+
+.text-primary-shahada {
+  color: #6f42c1 !important;
+}
+
+/* Shahada Extended Spacer Utilities (6..10) */
+.px-6 { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+.px-8 { padding-left: 3rem !important; padding-right: 3rem !important; }
+.py-6 { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+.py-7 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+.py-8 { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+.pt-6 { padding-top: 1.5rem !important; }
+.pb-6 { padding-bottom: 1.5rem !important; }
+.mt-6 { margin-top: 1.5rem !important; }
+.my-6 { margin-top: 1.5rem !important; margin-bottom: 1.5rem !important; }
+
+@media (min-width: 768px) {
+  .py-md-7 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+  .pb-md-6 { padding-bottom: 1.5rem !important; }
+}
+
+@media (min-width: 992px) {
+  .py-lg-10 { padding-top: 5rem !important; padding-bottom: 5rem !important; }
+}
+
+/* Typography & Navbar */
+.navbar-brand {
+  font-weight: 600;
+  color: #212529;
+  letter-spacing: -0.01em;
+}
+
+.navbar-nav .nav-link {
+  color: #495057;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #6f42c1;
+}
+
+.h1, h1, h2.h1 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Large Hero Header with Dual Scientific Video Backdrop */
+.hero-banner {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  background-color: #161026;
+}
+
+.hero-video-backdrop {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  z-index: 0;
+}
+
+.hero-video-pane {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-video-pane video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-video-pane--defects video {
+  filter: saturate(1.15) contrast(1.08);
+}
+
+.hero-video-pane--waves video {
+  filter: saturate(1.2) brightness(0.96);
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 252, 240, 0.28) 0%,
+    rgba(255, 252, 240, 0.16) 50%,
+    rgba(22, 16, 38, 0.18) 100%
+  );
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(238, 190, 250, 0.85);
+  border-radius: 0.75rem;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 16px 38px rgba(33, 21, 56, 0.14);
+}
+
+.hero-portrait-frame {
+  position: relative;
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 4px solid rgba(255, 255, 255, 0.96);
+  box-shadow: 0 20px 45px rgba(18, 10, 36, 0.42);
+}
+
+.hero-portrait-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 14%;
+  transform: scale(1.09);
+  transform-origin: center 22%;
+  display: block;
+}
+
+.hero-video-badge-row {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.hero-video-chip {
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(22, 16, 38, 0.68);
+  border: 1px solid rgba(238, 190, 250, 0.45);
+  backdrop-filter: blur(6px);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+@media (max-width: 767.98px) {
+  .hero-banner {
+    min-height: auto;
+  }
+
+  .hero-video-backdrop {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .hero-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 252, 240, 0.84) 55%,
+      rgba(22, 16, 38, 0.28) 100%
+    );
+  }
+
+  .hero-text-panel {
+    padding: 1.5rem;
+  }
+
+  .hero-video-badge-row {
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+}
+
+/* Project Cards & Collapsible Summaries */
+.project-item {
+  border-bottom: 1px solid #eebefa;
+}
+
+.project-item:last-child {
+  border-bottom: none;
+}
+
+.project-status-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6f42c1;
+  background: rgba(111, 66, 193, 0.09);
+  border: 1px solid #eebefa;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+.project-status-pill--published {
+  color: #0f5132;
+  background: rgba(25, 135, 84, 0.1);
+  border-color: rgba(25, 135, 84, 0.35);
+}
+
+.project-abstract-card {
+  background-color: #ffffff;
+  border: 1px solid #eebefa;
+  border-radius: 0.65rem;
+}
+
+.project-media-figure {
+  background: #ffffff;
+  border: 1px solid #eebefa;
+  border-radius: 0.65rem;
+  padding: 0.75rem;
+}
+
+.project-media-figure img {
+  width: 100%;
+  border-radius: 0.45rem;
+  display: block;
+}
+
+.skill-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #495057;
+  background: #FFFCF0;
+  border: 1px solid #eebefa;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+}
+
+/* Interactive Simulation Section */
+.sim-wrapper {
+  background: #ffffff;
+  border: 1px solid #eebefa;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+#simulation-canvas {
+  width: 100%;
+  display: block;
+  border-radius: 0.5rem;
+  border: 1px solid #eebefa;
+  background: #FFFCF0;
+  cursor: crosshair;
+}
+
+.sim-range {
+  accent-color: #6f42c1;
+}
+
+/* News & Media Cards */
+.news-thumb-img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  border-bottom: 1px solid #eebefa;
+}
+
+.media-feature-card {
+  background: #FFFCF0;
+  border: 1px solid #eebefa;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.media-feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(111, 66, 193, 0.1);
+}
+
+/* Contact Icons */
+.contact-link-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.65rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-link-item:hover {
+  background-color: rgba(111, 66, 193, 0.07);
+  transform: translateY(-2px);
+}
+
+.contact-link-item img,
+.contact-link-item svg {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
