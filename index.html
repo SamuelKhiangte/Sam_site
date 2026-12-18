@@ -2,933 +2,1081 @@
 <html lang="en" class="h-100">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Samuel Zomawia Khiangte | Academic Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Samuel Zomawia Khiangte | Academic Portfolio</title>
 
-  <!-- Meta tags for SEO -->
-  <meta name="description"
-    content="Academic Portfolio of Samuel Zomawia Khiangte - PhD Researcher in Machine Learning & Biophysics at the Indian Institute of Science (IISc). Specializing in Graph Neural Networks, deep learning, computer vision, and active matter.">
-  <meta name="keywords"
-    content="Samuel Zomawia Khiangte, Samuel Khiangte, IISc, Indian Institute of Science, Active Matter, Topological Defects, Graph Neural Networks, Machine Learning, Deep Learning, Biophysics, EMBO Reports, Fluid Dynamics">
-  <meta name="author" content="Samuel Zomawia Khiangte">
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Academic Portfolio of Samuel Zomawia Khiangte - PhD Researcher in Machine Learning & Biophysics at the Indian Institute of Science (IISc). Specializing in Graph Neural Networks, deep learning, computer vision, and active matter.">
+    <meta name="keywords"
+        content="Samuel Zomawia Khiangte, Samuel Khiangte, IISc, Indian Institute of Science, Active Matter, Topological Defects, Graph Neural Networks, Machine Learning, Deep Learning, Biophysics, EMBO Reports, Fluid Dynamics">
+    <meta name="author" content="Samuel Zomawia Khiangte">
 
-  <link rel="icon" type="image/png" href="./favicon.png">
-  <link rel="stylesheet" href="./css/vendor/bootstrap.min.css">
-  <link rel="stylesheet" href="./css/shahada.css">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="stylesheet" href="./css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/shahada.css">
 </head>
 
 <body class="d-flex flex-column h-100 justify-content-between">
 
-  <!-- Navbar (Shahada Template) -->
-  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
-    <div class="container col-xxl-8">
-      <a class="navbar-brand" href="#home">Samuel Zomawia Khiangte</a>
-      <button class="navbar-toggler border-0 px-1" type="button" data-bs-toggle="collapse"
-        data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
-        aria-label="Toggle navigation">
-        <img src="./assets/images/menu-alt-lined.svg" alt="Menu" width="28" height="28">
-      </button>
-      <div class="collapse navbar-collapse" id="navbarContent">
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link fs-5 active" aria-current="page" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#projects">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#teaching">CV &amp; Teaching</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#simulation">Simulation</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#news">News</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#affiliations">Affiliations</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link fs-5" href="#contact">Contact</a>
-          </li>
-        </ul>
-      </div>
+    <!-- Navbar (Shahada Template) -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container col-xxl-8">
+            <a class="navbar-brand" href="#home">Samuel Zomawia Khiangte</a>
+            <button class="navbar-toggler border-0 px-1" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <img src="./assets/images/menu-alt-lined.svg" alt="Menu" width="28" height="28">
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link fs-5 active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#teaching">CV &amp; Teaching</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#simulation">Simulation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#news">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#affiliations">Affiliations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- End of Navbar -->
+
+    <main>
+
+        <!-- Large Hero Header with Topological Defects & Actin Waves Video Backdrop -->
+        <header id="home" class="hero-banner border-bottom">
+            <div class="hero-video-backdrop" aria-hidden="true">
+                <div class="hero-video-pane hero-video-pane--defects">
+                    <video autoplay loop muted playsinline poster="./seed_46_1.gif">
+                        <source src="./assets/videos/topological_defects.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero-video-pane hero-video-pane--waves">
+                    <video autoplay loop muted playsinline poster="./primary_waves.gif">
+                        <source src="./assets/videos/actin_waves.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <div class="hero-scrim" aria-hidden="true"></div>
+
+            <div class="container col-xxl-8 px-4 px-md-6 py-6 py-lg-8 hero-content">
+                <div class="row flex-lg-row justify-content-between align-items-center g-4 g-lg-5 py-4">
+                    <div class="col-md-7 col-lg-6">
+                        <div class="hero-text-panel">
+                            <p class="text-uppercase fw-semibold small text-primary-shahada mb-2"
+                                style="letter-spacing: 0.08em;">
+                                Indian Institute of Science (IISc), Bangalore
+                            </p>
+                            <h1 class="h1 mb-2">Samuel Zomawia Khiangte</h1>
+                            <p class="fs-4 fw-medium mb-3">PhD Student in Physics · Biological Physics</p>
+                            <p class="fs-6 mb-4 text-body-secondary">
+                                Hi, I&rsquo;m Sam! I am a PhD student in Physics at the Indian Institute of Science,
+                                Bangalore, and my research interests are in Biological Physics. In my PhD, I work at the
+                                intersection of Physics, Biology, and Machine Learning, trying to find useful ways
+                                advances in Machine Learning algorithms can help us understand problems in biophysics
+                                and active matter physics. I work with Graph Neural Networks, interpretable ML models,
+                                and computer simulations, combining concepts from statistical physics, biology, and
+                                mathematics to model a wide variety of biological phenomena&mdash;ranging from wave
+                                formation and topological defect dynamics in our cells&rsquo; cytoskeletons to how
+                                pain rewires our nervous system. Please read more about my research and hobbies below.
+                                Thanks!
+                            </p>
+                            <div class="d-grid gap-2 d-sm-flex justify-content-sm-start">
+                                <a href="#contact"
+                                    class="btn btn-lg px-4 py-2 rounded text-uppercase text-nowrap btn-primary d-inline-flex align-items-center justify-content-center">Get
+                                    In Touch</a>
+                                <a href="#projects"
+                                    class="btn btn-lg px-4 py-2 rounded text-uppercase text-nowrap btn-outline-primary d-inline-flex align-items-center justify-content-center">Research</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5 col-lg-5">
+                        <div class="hero-portrait-frame">
+                            <img src="./assets/images/samuel-khiangte.jpg" alt="Photo of Samuel Zomawia Khiangte"
+                                class="d-block mx-lg-auto img-fluid hero-portrait-img" width="600" height="600">
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-video-badge-row" aria-hidden="true">
+                    <span class="hero-video-chip">Background: Topological Defects (GNN)</span>
+                    <span class="hero-video-chip">Actin Waves (TIRF-SIM)</span>
+                </div>
+            </div>
+        </header>
+        <!-- End of Hero -->
+
+        <!-- Projects & Publications Section -->
+        <section class="bg-body-tertiary" id="projects">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-4 mx-auto text-center">
+                    <h2 class="h1 text-uppercase">Research &amp; Projects</h2>
+                    <p class="fs-5 text-body-secondary mb-0">
+                        Investigating living and soft matter systems through Graph Neural Networks, computer vision,
+                        statistical
+                        mechanics, and high-resolution microscopy.
+                    </p>
+                </div>
+
+                <!-- Project 1 (Top): Graph Neural Networks & Topological Defects -->
+                <div class="p-3 py-6 pb-md-6 mx-auto project-item">
+                    <p class="fs-3 fw-medium mb-1">
+                        Learning Topological Defect Interactions in Active Fluids using Graph Neural Networks
+                    </p>
+                    <p class="fs-5 text-body-secondary mb-3">
+                        <strong>Samuel Zomawia Khiangte</strong> · Indian Institute of Science (IISc), Bangalore
+                    </p>
+                    <div class="d-md-flex justify-content-between align-items-center mb-3">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
+                            <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#project-1" aria-expanded="true"
+                                aria-controls="project-1">
+                                Summary
+                            </button>
+                            <a href="https://arxiv.org/pdf/2612.10808" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                Paper PDF (arXiv:2612.10808)
+                            </a>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
+                            <span class="project-status-pill">Preprint · arXiv:2612.10808</span>
+                        </div>
+                    </div>
+                    <div class="collapse show" id="project-1">
+                        <div class="card card-body fs-6 project-abstract-card p-4">
+                            <div class="row g-4 align-items-start">
+                                <div class="col-lg-8">
+                                    <p>
+                                        Topological defects are local patterns that form when the orientation of a
+                                        material cannot remain
+                                        uniform everywhere. To understand this, imagine a group of arrows representing
+                                        the orientation of
+                                        actin filaments in a cell. If the arrows point in different directions across
+                                        the cell, there can be
+                                        points around which their orientation continuously rotates. These points are
+                                        called topological
+                                        defects. They are called <em>topological</em> because the way the arrows wind
+                                        around them cannot be
+                                        removed simply by smoothly changing their orientation. To get rid of a defect,
+                                        it must interact with
+                                        another defect or the structure of the material must change significantly.
+                                    </p>
+                                    <p>
+                                        These defects are particularly interesting when we study the actin cytoskeleton,
+                                        the network of
+                                        protein filaments that helps cells maintain their shape, move and organise their
+                                        internal structures.
+                                        Actin filaments interact with motor proteins such as myosin, which pull on the
+                                        filaments and
+                                        generate forces. This makes the cytoskeleton an active system, where energy is
+                                        continuously used to
+                                        produce motion and rearrange the material. When we describe this system using
+                                        mathematical models,
+                                        we can represent the local orientation of the filaments using a field. Under
+                                        suitable conditions,
+                                        this field can develop different patterns, including asters and saddle-shaped
+                                        defects. An
+                                        inward-pointing aster collects material towards its centre, while an
+                                        outward-pointing aster pushes
+                                        material away from its centre. A saddle is another type of defect where the
+                                        orientation changes in
+                                        a different way around the centre. These structures are not just mathematical
+                                        features. Similar
+                                        patterns are observed in systems involving actin and myosin, and they can help
+                                        us understand how the
+                                        cytoskeleton organises itself.
+                                    </p>
+                                    <p>
+                                        An important question is how these defects interact with one another. In many
+                                        physical systems,
+                                        their motion can be understood by considering interactions between pairs of
+                                        defects. In other words,
+                                        we assume that the effect of one defect on another depends only on the two
+                                        defects and the distance
+                                        between them. However, active systems are more complicated. Each defect can
+                                        create changes in the
+                                        surrounding material, such as flows or regions of higher and lower
+                                        concentration. These changes can
+                                        extend over large distances and influence other nearby defects. This means that
+                                        the motion of one
+                                        defect may depend not only on its closest neighbour but also on the arrangement
+                                        of several other
+                                        defects around it.
+                                    </p>
+                                    <p>
+                                        In this work, I investigate whether interactions between defects in an active
+                                        system can really be
+                                        described using only pairwise interactions, or whether we need to consider the
+                                        influence of their
+                                        surrounding neighbours. I use a mathematical model of a two-dimensional
+                                        contractile polar fluid,
+                                        motivated by the behaviour of actin and myosin in the cell cortex. I first
+                                        simulate the system and
+                                        track how the defects move and interact over time. I then use graph neural
+                                        networks, a type of
+                                        machine learning method, to learn their dynamics directly from these
+                                        trajectories. I construct two
+                                        types of networks. One learns interactions between pairs of defects, while the
+                                        other can account for
+                                        the combined influence of several neighbouring defects.
+                                    </p>
+                                    <p>
+                                        To check that this approach works, I first test it on the well-known XY model,
+                                        where defects are
+                                        expected to interact mainly through pairwise forces. The pairwise network
+                                        performs well in this case
+                                        and reproduces the behaviour of the original simulations. However, when I apply
+                                        the same approach to
+                                        the active fluid, the results are very different. Although the pairwise model
+                                        can approximately
+                                        reproduce the total number of defects at intermediate times, it fails to capture
+                                        how many of each
+                                        type survive and how they are arranged in space. The many-body network, on the
+                                        other hand, reproduces
+                                        these features much more accurately. In particular, I find that an
+                                        outward-pointing aster moves
+                                        towards a nearby saddle more slowly when there are other defects in its
+                                        surroundings. A model based
+                                        only on pairs cannot capture this effect.
+                                    </p>
+                                    <p>
+                                        I also investigate what causes these changes in the interactions. One
+                                        interesting finding is that
+                                        the attraction between asters and saddles becomes weaker as the contractility of
+                                        the system
+                                        increases. I find that the local concentration of material around an
+                                        inward-pointing aster also
+                                        plays an important role. This aster creates a region of high concentration
+                                        around itself, which can
+                                        influence the orientation of the surrounding filaments. I propose that this
+                                        region creates an
+                                        additional push on a nearby saddle, opposing the usual attraction between the
+                                        two defects. This
+                                        provides a possible explanation for why their approach becomes slower.
+                                    </p>
+                                    <p class="mb-3">
+                                        Overall, this work shows that understanding how defects interact requires us to
+                                        look beyond isolated
+                                        pairs, particularly in active systems such as the actin cytoskeleton. The
+                                        surrounding environment and
+                                        the presence of other defects can change how two defects interact. By combining
+                                        mathematical
+                                        modelling with machine learning, I show how we can extract these interactions
+                                        directly from the
+                                        motion of defects, without having to assume their mathematical form in advance.
+                                        This approach could
+                                        also be useful for studying real biological systems, where we can track defects
+                                        experimentally even
+                                        when the underlying equations governing the system are not known.
+                                    </p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <span class="skill-badge">Graph Neural Networks</span>
+                                        <span class="skill-badge">Topological Defects</span>
+                                        <span class="skill-badge">Active Polar Fluid</span>
+                                        <span class="skill-badge">JAX / Flax</span>
+                                        <span class="skill-badge">Many-Body Interactions</span>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="project-media-figure">
+                                        <img src="./seed_46_1.gif"
+                                            alt="Topological defect dynamics and GNN interaction trajectories">
+                                        <p class="small text-body-secondary text-center mt-2 mb-0">
+                                            Figure: Defect dynamics and interaction trajectories in the simulated active
+                                            fluid (Seed 46).
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Project 1 -->
+
+                <!-- Project 2 (Second): Actin Waves & Receptor Dynamics in T Cells -->
+                <div class="p-3 py-6 pb-md-6 mx-auto project-item">
+                    <p class="fs-3 fw-medium mb-1">
+                        Actin waves guide an outward movement of microclusters in the lymphocyte immunological synapse
+                    </p>
+                    <p class="fs-5 text-body-secondary mb-3">
+                        Dey, A., <strong>Khiangte, S.Z.</strong>, Mandal, S. et al. · <em>EMBO Rep</em> 27, 834–852
+                        (2026)
+                    </p>
+                    <div class="d-md-flex justify-content-between align-items-center mb-3">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
+                            <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#project-2"
+                                aria-expanded="false" aria-controls="project-2">
+                                Abstract &amp; Findings
+                            </button>
+                            <a href="https://doi.org/10.1038/s44319-025-00676-2" target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                DOI / Paper
+                            </a>
+                            <a href="https://timesofindia.indiatimes.com/india/actin-waves-help-t-cells-reuse-key-receptors-iisc-study/articleshow/126581874.cms"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                Times of India
+                            </a>
+                            <a href="https://phys.org/news/2026-01-actin-wavefronts-cell-receptors-endocytosis.html"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                Phys.org
+                            </a>
+                            <a href="./primary_waves.avi" download
+                                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                Video (AVI)
+                            </a>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
+                            <span class="project-status-pill project-status-pill--published">Published · EMBO
+                                Reports</span>
+                        </div>
+                    </div>
+                    <div class="collapse" id="project-2">
+                        <div class="card card-body fs-6 project-abstract-card p-4">
+                            <div class="row g-4 align-items-start">
+                                <div class="col-lg-7">
+                                    <p>
+                                        We investigate the complex cytoskeletal mechanics of the <strong>immunological
+                                            synapse</strong>—the
+                                        contact junction between a T cell and an antigen-presenting cell (APC) that
+                                        initiates the adaptive
+                                        immune response.
+                                    </p>
+                                    <p>
+                                        Using high-resolution <strong>Total Internal Reflection-Structured Illumination
+                                            Microscopy
+                                            (TIRF-SIM)</strong> combined with quantitative tracking and object detection
+                                        algorithms, we
+                                        discovered that roughly 40% of motile T Cell Receptor (TCR) microclusters move
+                                        anterogradely
+                                        (outward) toward the cell boundary, driven by outward-propagating <strong>actin
+                                            waves</strong>.
+                                        This outward movement, mediated by the <strong>Wiskott-Aldrich Syndrome Protein
+                                            (WASP)</strong>
+                                        acting as a molecular tether, allows roughly 50% of antigen receptors to escape
+                                        degradation at the
+                                        synapse center, maintaining receptor homeostasis and prolonging signaling
+                                        viability.
+                                    </p>
+                                    <h4 class="h6 text-uppercase text-primary-shahada mt-3">Experimental System</h4>
+                                    <ul>
+                                        <li><strong>Cells:</strong> Live primary murine T cells (both CD8+ and CD4+)
+                                            compared against
+                                            immortalized Jurkat T cells.</li>
+                                        <li><strong>Activation Platform:</strong> Glass-supported lipid bilayers (SLBs)
+                                            reconstituted with
+                                            anti-CD3 and ICAM1 ligands mimicking an antigen-presenting cell.</li>
+                                        <li><strong>Imaging:</strong> TIRF-SIM combined with computational tracking to
+                                            quantify F-actin and
+                                            TCR microcluster movements in real time.</li>
+                                    </ul>
+                                    <h4 class="h6 text-uppercase text-primary-shahada mt-3">Key Findings</h4>
+                                    <ul>
+                                        <li><strong>Outward TCR Movement:</strong> Unlike Jurkat lines showing
+                                            predominantly inward flow,
+                                            ~40% of motile TCR microclusters in primary T cells move anterogradely
+                                            toward the periphery.</li>
+                                        <li><strong>Novel Actin Waves:</strong> Outward receptor motion is physically
+                                            driven by
+                                            outward-propagating actin waves coexisting with inward retrograde F-actin
+                                            flow.</li>
+                                        <li><strong>Role of WASP:</strong> WASP tethers TCR microclusters to outward
+                                            actin waves; in
+                                            WASP<sup>-/-</sup> T cells, waves still form but receptors slip and fail to
+                                            move outward.</li>
+                                        <li><strong>Signaling Homeostasis:</strong> Sweeping receptors outward protects
+                                            ~50% of antigen
+                                            receptors from endocytosis at the cSMAC, sustaining immune signaling.</li>
+                                    </ul>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <span class="skill-badge">TIRF-SIM</span>
+                                        <span class="skill-badge">Cytoskeletal Mechanics</span>
+                                        <span class="skill-badge">Primary T Cells</span>
+                                        <span class="skill-badge">WASP Pathway</span>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5">
+                                    <div class="project-media-figure">
+                                        <img src="./primary_waves.gif"
+                                            alt="TIRF-SIM visualization of propagating actin waves in primary T cells">
+                                        <p class="small text-body-secondary text-center mt-2 mb-0">
+                                            Figure: Running TIRF-SIM visualization of propagating actin waves in primary
+                                            T cells.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Project 2 -->
+
+                <!-- Project 3 (Third / Last among main papers): Interface Fluctuations -->
+                <div class="p-3 py-6 pb-md-6 mx-auto project-item">
+                    <p class="fs-3 fw-medium mb-1">
+                        Interface Fluctuations in a Turbulent Binary Fluid using Data-Driven Methods
+                    </p>
+                    <p class="fs-5 text-body-secondary mb-3">
+                        <strong>Samuel Z Khiangte</strong>, Triparna Sanyal, Sumantra Sarkar, Nairita Pal ·
+                        arXiv:2603.02341 (2026)
+                    </p>
+                    <div class="d-md-flex justify-content-between align-items-center mb-3">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
+                            <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#project-3"
+                                aria-expanded="false" aria-controls="project-3">
+                                Abstract
+                            </button>
+                            <a href="https://doi.org/10.48550/arXiv.2603.02341" target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
+                                arXiv:2603.02341
+                            </a>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
+                            <span class="project-status-pill">Preprint · arXiv:2603.02341</span>
+                        </div>
+                    </div>
+                    <div class="collapse" id="project-3">
+                        <div class="card card-body fs-6 project-abstract-card p-4">
+                            <p>
+                                We apply statistical physics and data-driven modeling to analyze out-of-equilibrium
+                                <strong>interface
+                                    fluctuations in turbulent binary fluids</strong>.
+                            </p>
+                            <p>
+                                By leveraging time-series analysis, signal processing, and machine learning algorithms
+                                on large-scale
+                                high-performance simulation datasets, we characterize the complex, chaotic interface
+                                deformations under
+                                intense turbulent shear flows. This approach extracts underlying scaling laws, dynamical
+                                parameters, and
+                                statistical features of fluid interfaces that are otherwise analytically intractable.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="skill-badge">Time-Series Modeling</span>
+                                <span class="skill-badge">Binary Fluids</span>
+                                <span class="skill-badge">Turbulence</span>
+                                <span class="skill-badge">HPC Simulations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Project 3 -->
+
+                <!-- Pending / Ongoing Work -->
+                <div class="pt-6 pb-2 mx-auto">
+                    <h3 class="fs-4 text-uppercase text-primary-shahada mb-0">Ongoing &amp; Pending Work</h3>
+                </div>
+
+                <!-- Project 4: Phase Field Modeling of Epithelial Cells -->
+                <div class="p-3 py-6 pb-md-6 mx-auto project-item">
+                    <p class="fs-3 fw-medium mb-1">
+                        Phase Field Modeling of Epithelial Cells
+                    </p>
+                    <p class="fs-5 text-body-secondary mb-3">
+                        <strong>Samuel Zomawia Khiangte</strong> · Computational Biophysics &amp; Tissue Mechanics
+                    </p>
+                    <div class="d-md-flex justify-content-between align-items-center mb-3">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                            <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#project-4"
+                                aria-expanded="false" aria-controls="project-4">
+                                Summary
+                            </button>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
+                            <span class="project-status-pill">Ongoing</span>
+                        </div>
+                    </div>
+                    <div class="collapse" id="project-4">
+                        <div class="card card-body fs-6 project-abstract-card p-4">
+                            <div class="row g-4 align-items-start">
+                                <div class="col-lg-7">
+                                    <p>
+                                        <strong>Epithelial Cells:</strong> Epithelial cells form cohesive, tightly
+                                        packed layers (epithelia)
+                                        that line the surfaces of organs, cavities, and blood vessels, acting as
+                                        protective barriers and
+                                        active physical interfaces.
+                                    </p>
+                                    <p>
+                                        <strong>Collective Mechanics:</strong> Epithelial layers exhibit rich collective
+                                        dynamics, including
+                                        liquid-like flows, solid-like jamming transitions, collective wound healing, and
+                                        epithelial-to-mesenchymal transitions (EMT) central to cancer metastasis.
+                                    </p>
+                                    <p>
+                                        To model their highly deformable shapes, division, and stress propagation, we
+                                        implement a
+                                        <strong>phase field model</strong>. Rather than explicitly tracking discrete
+                                        cell boundaries, each
+                                        cell is represented by a continuous field variable varying smoothly from 1
+                                        (inside the cell) to 0
+                                        (outside), naturally handling cell division, collision, and large-scale
+                                        deformation.
+                                    </p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <span class="skill-badge">Phase Field Modeling</span>
+                                        <span class="skill-badge">Collective Cell Migration</span>
+                                        <span class="skill-badge">Biophysics</span>
+                                        <span class="skill-badge">Tissue Dynamics</span>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5">
+                                    <div class="project-media-figure">
+                                        <img src="./epithelia.gif" alt="Epithelial cell phase field simulation">
+                                        <p class="small text-body-secondary text-center mt-2 mb-0">
+                                            Figure: Phase field simulation showing deformable epithelial cells.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Project 4 -->
+
+                <!-- Project 5: AI-Driven Diagnostics of Rheumatoid Arthritis -->
+                <div class="p-3 py-6 pb-md-6 mx-auto project-item">
+                    <p class="fs-3 fw-medium mb-1">
+                        AI-Driven Diagnostics of Rheumatoid Arthritis
+                    </p>
+                    <p class="fs-5 text-body-secondary mb-3">
+                        <strong>Samuel Zomawia Khiangte</strong> · Computer Vision &amp; Clinical Decision Support
+                    </p>
+                    <div class="d-md-flex justify-content-between align-items-center mb-3">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                            <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2"
+                                type="button" data-bs-toggle="collapse" data-bs-target="#project-5"
+                                aria-expanded="false" aria-controls="project-5">
+                                Summary
+                            </button>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
+                            <span class="project-status-pill">Ongoing</span>
+                        </div>
+                    </div>
+                    <div class="collapse" id="project-5">
+                        <div class="card card-body fs-6 project-abstract-card p-4">
+                            <p>
+                                <strong>Rheumatoid Arthritis (RA):</strong> RA is a chronic systemic autoimmune disease
+                                characterized by
+                                painful joint inflammation, synovial hypertrophy, and progressive bone and cartilage
+                                destruction.
+                            </p>
+                            <p>
+                                <strong>Diagnostics via Cell Image Analysis:</strong> During inflammatory responses,
+                                patient immune
+                                cells (such as neutrophils and macrophages) display significant alterations in their
+                                shape, motility, and
+                                cytoskeletal structures. We build automated computer vision and deep learning pipelines
+                                (utilizing
+                                Convolutional Neural Networks) to analyze high-throughput fluorescence microscopy images
+                                of these immune
+                                cells. By detecting and classifying sub-micron structural modifications and cell shape
+                                distributions, the
+                                model delivers quantitative diagnostic predictions for clinical decision support.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="skill-badge">Clinical Diagnostics</span>
+                                <span class="skill-badge">Computer Vision</span>
+                                <span class="skill-badge">Image Segmentation</span>
+                                <span class="skill-badge">Autoimmune Pathophysiology</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Project 5 -->
+
+            </div>
+        </section>
+        <!-- End of Projects -->
+
+        <!-- Teaching, Experience, Education & Technical Profile (Shahada Teaching Layout) -->
+        <section class="bg-white" id="teaching">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-6 mx-auto text-center">
+                    <h2 class="h1 text-uppercase">Curriculum Vitae &amp; Teaching</h2>
+                </div>
+
+                <div class="px-3 py-6 mx-auto border-bottom">
+                    <h3 class="fs-3 text-body-secondary">Graduate Researcher — Machine Learning &amp; Biophysics</h3>
+                    <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
+                    <ul class="fs-6 text-body-secondary mb-3">
+                        <li>Designed and deployed a deep learning pipeline (CNNs + computer vision) to diagnose
+                            rheumatoid arthritis
+                            from fluorescence microscopy images of immune cells—translating high-dimensional visual data
+                            into a
+                            clinical decision-support tool.</li>
+                        <li>Applied data-driven computational methods to investigate interfacial fluctuations in binary
+                            fluid
+                            turbulence—a complex time-series modelling problem involving large-scale simulation data
+                            (arXiv:2603.02341).</li>
+                        <li>Built and evaluated object detection algorithms to characterise a previously undescribed
+                            class of
+                            cytoskeletal dynamics in T cells, enabling quantitative analysis across large image
+                            datasets.</li>
+                        <li>Implemented Graph Neural Networks (GNNs) in JAX to model active interaction networks in
+                            actin
+                            cytoskeleton dynamics and topological defect trajectories (arXiv:2612.10808).</li>
+                    </ul>
+                    <div class="d-md-flex justify-content-between pt-2">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start pb-3 pb-md-0">
+                            <a href="#projects" class="btn btn-outline-primary btn-sm px-4 py-2 text-uppercase">View
+                                Projects</a>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center">
+                            <div class="px-2 me-md-2 text-uppercase mb-2 mb-md-0">Researcher</div>
+                            <div class="px-2 me-md-2 text-uppercase">2023 – Present</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-3 py-6 mx-auto border-bottom">
+                    <h3 class="fs-3 text-body-secondary">Teaching Assistant — Computational Physics, Biophysics &amp;
+                        Mathematics</h3>
+                    <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
+                    <p class="fs-5">
+                        Designed assessments and delivered tutorials for graduate courses in Computational Physics,
+                        Biophysics, and
+                        Mathematics; mentored students on Python-based scientific computing and machine learning
+                        methods.
+                    </p>
+                    <div class="d-md-flex justify-content-between pt-2">
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start pb-3 pb-md-0">
+                            <a href="./CV.md" target="_blank"
+                                class="btn btn-outline-primary btn-sm px-4 py-2 text-uppercase">Full CV
+                                (Markdown)</a>
+                        </div>
+                        <div class="d-md-flex justify-content-md-start align-items-center">
+                            <div class="px-2 me-md-2 text-uppercase mb-2 mb-md-0">Teaching Assistant</div>
+                            <div class="px-2 me-md-2 text-uppercase">2024 – 2025</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-3 py-6 mx-auto border-bottom">
+                    <h3 class="fs-3 text-body-secondary">MS-PhD in Physical Science (Biological Physics)</h3>
+                    <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
+                    <p class="fs-5 mb-2">
+                        Focus: Machine Learning, Deep Learning, Computational Physics, Statistical Mechanics, Biological
+                        Physics.
+                    </p>
+                    <div class="d-md-flex justify-content-end">
+                        <div class="px-2 me-md-2 text-uppercase">Graduate Degree</div>
+                        <div class="px-2 me-md-2 text-uppercase">2021 – Present</div>
+                    </div>
+                </div>
+
+                <div class="px-3 py-6 mx-auto border-bottom">
+                    <h3 class="fs-3 text-body-secondary">BSc in Physics</h3>
+                    <p class="fs-5 text-body-secondary">St. Stephen's College, University of Delhi</p>
+                    <div class="d-md-flex justify-content-end">
+                        <div class="px-2 me-md-2 text-uppercase">Undergraduate Degree</div>
+                        <div class="px-2 me-md-2 text-uppercase">2018 – 2021</div>
+                    </div>
+                </div>
+
+                <div class="px-3 py-6 mx-auto">
+                    <h3 class="fs-4 text-body-secondary mb-3">Core Technical Profile</h3>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="skill-badge">TensorFlow &amp; Keras</span>
+                        <span class="skill-badge">JAX / Flax</span>
+                        <span class="skill-badge">CNNs &amp; GNNs</span>
+                        <span class="skill-badge">Image Segmentation</span>
+                        <span class="skill-badge">Object Detection</span>
+                        <span class="skill-badge">Signal Processing</span>
+                        <span class="skill-badge">Time Series Analysis</span>
+                        <span class="skill-badge">Fluorescence Microscopy CV</span>
+                        <span class="skill-badge">OpenCV &amp; NumPy</span>
+                        <span class="skill-badge">Python / C++ / Julia</span>
+                        <span class="skill-badge">HPC / Cluster Computing</span>
+                        <span class="skill-badge">LaTeX &amp; SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Teaching & CV -->
+
+        <!-- Interactive Active Matter Simulation Section -->
+        <section class="bg-body-tertiary" id="simulation">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-4 mx-auto text-center">
+                    <h2 class="h1 text-uppercase">What is Active Matter?</h2>
+                </div>
+
+                <div class="mx-auto mb-4 fs-5 text-body-secondary">
+                    <p>
+                        <strong>Active matter</strong> refers to assemblies of individual agents—such as biological
+                        cells, bacteria,
+                        or synthetic micro-swimmers—that consume energy from their environment or internal stores to
+                        generate
+                        self-propelled motion. Unlike passive systems governed by classical thermodynamics, active
+                        matter is
+                        inherently out of thermodynamic equilibrium.
+                    </p>
+                    <p>
+                        This local energy consumption gives rise to spectacular collective phenomena, including
+                        flocking, swarming,
+                        active phase separation, and the formation of dynamic network structures. In cellular
+                        biophysics, active
+                        forces drive crucial processes like tissue development, wound healing, and tumor metastasis.
+                    </p>
+                    <p class="text-body">
+                        <strong>Interactive Collective Simulation:</strong> Below is a live simulation modeling these
+                        out-of-equilibrium dynamics. The agents align their direction of motion with neighboring
+                        particles (alignment
+                        rules). When they touch, they form transient physical connections (represented by the purple
+                        lines) that
+                        simulate cell-cell adhesion forces. Adjust the sliders or click anywhere on the canvas to place
+                        or remove
+                        obstacles.
+                    </p>
+                </div>
+
+                <div class="sim-wrapper">
+                    <div class="row g-4 align-items-center" id="sim-controls">
+                        <div class="col-lg-8">
+                            <canvas id="simulation-canvas"></canvas>
+                        </div>
+                        <div class="col-lg-4">
+                            <h3 class="fs-4 mb-3">Simulation Controls</h3>
+
+                            <div class="mb-3">
+                                <label for="param-speed" class="form-label d-flex justify-content-between mb-1">
+                                    <span>Velocity</span>
+                                    <span id="param-speed-val" class="fw-semibold text-primary-shahada">2.0</span>
+                                </label>
+                                <input type="range" class="form-range sim-range" id="param-speed" min="0.5" max="5.0"
+                                    step="0.1" value="2.0">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="param-alignment" class="form-label d-flex justify-content-between mb-1">
+                                    <span>Alignment Force</span>
+                                    <span id="param-alignment-val" class="fw-semibold text-primary-shahada">1.5</span>
+                                </label>
+                                <input type="range" class="form-range sim-range" id="param-alignment" min="0.0"
+                                    max="4.0" step="0.1" value="1.5">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="param-adhesion" class="form-label d-flex justify-content-between mb-1">
+                                    <span>Adhesion Strength</span>
+                                    <span id="param-adhesion-val" class="fw-semibold text-primary-shahada">2.0</span>
+                                </label>
+                                <input type="range" class="form-range sim-range" id="param-adhesion" min="0.0" max="5.0"
+                                    step="0.2" value="2.0">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="param-obstacles" class="form-label d-flex justify-content-between mb-1">
+                                    <span>Obstacle Count</span>
+                                    <span id="param-obstacles-val" class="fw-semibold text-primary-shahada">4</span>
+                                </label>
+                                <input type="range" class="form-range sim-range" id="param-obstacles" min="0" max="10"
+                                    step="1" value="4">
+                            </div>
+
+                            <button id="btn-reset-sim" class="btn btn-primary w-100 text-uppercase">
+                                Reset Simulation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Interactive Simulation -->
+
+        <!-- News, Conferences & Video Presentation Section (Shahada News Layout) -->
+        <section class="bg-white" id="news">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-4 text-center">
+                    <h2 class="h1 text-uppercase">News, Talks &amp; Conferences</h2>
+                </div>
+
+                <!-- Research Video Presentation -->
+                <div class="p-4 mb-5 rounded-3 bg-body-tertiary border-shahada">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-md-6">
+                            <span class="project-status-pill mb-2">Video Presentation</span>
+                            <h3 class="fs-4 mt-2">Research Presentation: Machine Learning &amp; Biophysics</h3>
+                            <p class="text-body-secondary">
+                                A video overview of my research combining deep learning (GNNs, CNNs) and physics-based
+                                models (active
+                                matter, phase fields) to analyze cellular systems, active matter collectives, and fluid
+                                turbulence at the
+                                Indian Institute of Science (IISc).
+                            </p>
+                            <a href="https://www.youtube.com/watch?v=_g3hDu3ad7Q&t=3s" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-primary btn-sm text-uppercase px-4 py-2">
+                                Watch on YouTube
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="ratio ratio-16x9 rounded overflow-hidden border-shahada">
+                                <iframe src="https://www.youtube.com/embed/_g3hDu3ad7Q?start=3"
+                                    title="Research Presentation: Machine Learning & Biophysics"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Coverage Cards -->
+                <div class="row g-4 mb-5">
+                    <div class="col-md-6">
+                        <a href="https://timesofindia.indiatimes.com/india/actin-waves-help-t-cells-reuse-key-receptors-iisc-study/articleshow/126581874.cms"
+                            target="_blank" rel="noopener noreferrer"
+                            class="text-decoration-none text-reset d-block h-100">
+                            <div class="media-feature-card h-100">
+                                <img src="./news_screenshot_1.png" alt="Times of India article screenshot"
+                                    class="news-thumb-img">
+                                <div class="p-4">
+                                    <span class="project-status-pill mb-2">Times of India</span>
+                                    <h3 class="fs-5 mt-2">Actin waves help T-cells reuse key receptors: IISc study</h3>
+                                    <p class="text-body-secondary mb-0">
+                                        Coverage in the Times of India highlighting how cytoskeletal wavefronts maintain
+                                        lymphocyte
+                                        receptor signaling.
+                                    </p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6">
+                        <a href="https://phys.org/news/2026-01-actin-wavefronts-cell-receptors-endocytosis.html"
+                            target="_blank" rel="noopener noreferrer"
+                            class="text-decoration-none text-reset d-block h-100">
+                            <div class="media-feature-card h-100">
+                                <img src="./news_screenshot_2.png" alt="Phys.org article screenshot"
+                                    class="news-thumb-img">
+                                <div class="p-4">
+                                    <span class="project-status-pill mb-2">Phys.org</span>
+                                    <h3 class="fs-5 mt-2">Actin wavefronts guide cell receptors to escape endocytosis
+                                    </h3>
+                                    <p class="text-body-secondary mb-0">
+                                        Feature in Phys.org detailing the biophysical mechanism of T-cell receptor
+                                        synapse homeostasis.
+                                    </p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- News & Conference Timeline Rows (Shahada Style) -->
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <a class="text-body-secondary text-decoration-none fs-5" href="https://arxiv.org/pdf/2612.10808"
+                        target="_blank" rel="noopener noreferrer">
+                        Preprint posted: Learning Topological Defect Interactions in Active Fluids using Graph Neural
+                        Networks
+                        (arXiv:2612.10808)
+                    </a>
+                    <div class="text-uppercase pt-3 pt-md-0">2026</div>
+                </div>
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <a class="text-body-secondary text-decoration-none fs-5"
+                        href="https://doi.org/10.48550/arXiv.2603.02341" target="_blank" rel="noopener noreferrer">
+                        Preprint posted: Interface Fluctuations in a Turbulent Binary Fluid using Data-Driven Methods
+                        (arXiv:2603.02341)
+                    </a>
+                    <div class="text-uppercase pt-3 pt-md-0">Mar 2026</div>
+                </div>
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <a class="text-body-secondary text-decoration-none fs-5"
+                        href="https://doi.org/10.1038/s44319-025-00676-2" target="_blank" rel="noopener noreferrer">
+                        Published in EMBO Reports (Vol. 27, 834–852): Actin waves guide outward microcluster movement in
+                        T cells
+                    </a>
+                    <div class="text-uppercase pt-3 pt-md-0">Jan 2026</div>
+                </div>
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <span class="text-body-secondary fs-5">
+                        CompFlu — Annual Meeting of Complex Fluids and Soft Matter (Event Organiser &amp; Presenter,
+                        IISc Bangalore)
+                    </span>
+                    <div class="text-uppercase pt-3 pt-md-0">2025</div>
+                </div>
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <span class="text-body-secondary fs-5">
+                        Frontiers in Nonequilibrium Statistical Mechanics (Poster Presentation, IMSC Chennai)
+                    </span>
+                    <div class="text-uppercase pt-3 pt-md-0">2025</div>
+                </div>
+            </div>
+        </section>
+        <!-- End of News -->
+
+        <!-- Affiliations & Beyond the Lab (Shahada Affiliations Layout) -->
+        <section class="bg-body-tertiary" id="affiliations">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-4 text-center">
+                    <h2 class="h1 text-uppercase">Affiliations &amp; Beyond the Lab</h2>
+                    <p class="fs-5 text-body-secondary mb-0">
+                        Academic affiliations, community leadership, and musical pursuits outside research.
+                    </p>
+                </div>
+
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <p class="fs-5 mb-0 pb-3 pb-md-0">
+                        <strong>Indian Institute of Science (IISc), Bangalore</strong> — MS-PhD Researcher, Biological
+                        Physics
+                    </p>
+                    <span class="text-uppercase">2021 – Present</span>
+                </div>
+
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <div class="mb-0 pb-3 pb-md-0">
+                        <p class="fs-5 mb-2">
+                            <strong>Music — Piano &amp; Choir Conducting</strong>
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="https://www.youtube.com/watch?v=0ogep74y5Ys" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-outline-primary btn-sm text-uppercase px-3">
+                                Choir Conducting (Video 1)
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=sEkLnteYNXI" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-outline-primary btn-sm text-uppercase px-3">
+                                Choir Conducting (Video 2)
+                            </a>
+                        </div>
+                    </div>
+                    <span class="text-uppercase">Music</span>
+                </div>
+
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <p class="fs-5 mb-0 pb-3 pb-md-0">
+                        <strong>Kristian Thalai Pawl (KTP) Church Youth Group</strong> — Treasurer
+                    </p>
+                    <span class="text-uppercase">Youth Group</span>
+                </div>
+
+                <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
+                    <p class="fs-5 mb-0 pb-3 pb-md-0">
+                        <strong>Bangalore Mizo Association</strong> — Section Secretary (Serving the Mizo community in
+                        Bangalore
+                        through welfare and organization)
+                    </p>
+                    <span class="text-uppercase">Community Welfare</span>
+                </div>
+            </div>
+        </section>
+        <!-- End of Affiliations -->
+
+        <!-- Contact Section (Shahada Contact Layout) -->
+        <section class="bg-white" id="contact">
+            <div class="container col-xxl-8 px-6 py-8 py-lg-10">
+                <div class="p-3 pb-md-6 text-center">
+                    <h2 class="h1 text-uppercase">Contact</h2>
+                    <p class="fs-5 text-body-secondary mb-0">
+                        Bangalore, India · Indian Institute of Science (IISc)
+                    </p>
+                </div>
+                <div class="p-3 pb-md-4 text-center d-flex flex-wrap justify-content-center gap-4">
+                    <a href="mailto:samuelk@iisc.ac.in"
+                        class="fs-4 text-body-secondary text-decoration-none contact-link-item">
+                        <img src="./assets/images/envelope-square.svg" alt="Email">
+                        <span>Email</span>
+                    </a>
+                    <a href="https://linkedin.com/in/samuel-khiangte" target="_blank" rel="noopener noreferrer"
+                        class="fs-4 text-body-secondary text-decoration-none contact-link-item">
+                        <img src="./assets/images/linkedin-original.svg" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/SamuelKhiangte" target="_blank" rel="noopener noreferrer"
+                        class="fs-4 text-body-secondary text-decoration-none contact-link-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#6f42c1" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer"
+                        class="fs-4 text-body-secondary text-decoration-none contact-link-item">
+                        <img src="./assets/images/academia-square.svg" alt="Google Scholar">
+                        <span>Google Scholar</span>
+                    </a>
+                    <a href="https://arxiv.org/pdf/2612.10808" target="_blank" rel="noopener noreferrer"
+                        class="fs-4 text-body-secondary text-decoration-none contact-link-item">
+                        <img src="./assets/images/researchgate.svg" alt="Latest Preprint">
+                        <span>Latest Preprint</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- End of Contact -->
+
+    </main>
+
+    <!-- Footer (Shahada Template) -->
+    <div class="bg-body-secondary">
+        <footer class="py-3 my-6">
+            <div class="border-bottom">
+                <div class="container mt-auto">
+                    <ul class="nav justify-content-center pb-3 mb-3">
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#teaching">CV &amp; Teaching</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#simulation">Simulation</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#news">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#affiliations">Affiliations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 text-body-secondary fs-5" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container mt-auto pt-4">
+                <p class="text-center text-body-secondary mb-1">
+                    &copy; 2026 Samuel Zomawia Khiangte. All rights reserved.
+                </p>
+                <p class="text-center text-body-secondary small mb-0">
+                    Based on the <a class="text-decoration-none"
+                        href="https://github.com/avicndugu/jekyll-shahada-theme" target="_blank"
+                        rel="noopener noreferrer">Shahada
+                        Academic Theme</a> · Hosted on GitHub Pages
+                </p>
+            </div>
+        </footer>
     </div>
-  </nav>
-  <!-- End of Navbar -->
 
-  <main>
-
-    <!-- Large Hero Header with Topological Defects & Actin Waves Video Backdrop -->
-    <header id="home" class="hero-banner border-bottom">
-      <div class="hero-video-backdrop" aria-hidden="true">
-        <div class="hero-video-pane hero-video-pane--defects">
-          <video autoplay loop muted playsinline poster="./seed_46_1.gif">
-            <source src="./assets/videos/topological_defects.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="hero-video-pane hero-video-pane--waves">
-          <video autoplay loop muted playsinline poster="./primary_waves.gif">
-            <source src="./assets/videos/actin_waves.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-
-      <div class="container col-xxl-8 px-4 px-md-6 py-6 py-lg-8 hero-content">
-        <div class="row flex-lg-row justify-content-between align-items-center g-4 g-lg-5 py-4">
-          <div class="col-md-7 col-lg-6">
-            <div class="hero-text-panel">
-              <p class="text-uppercase fw-semibold small text-primary-shahada mb-2" style="letter-spacing: 0.08em;">
-                Indian Institute of Science (IISc), Bangalore
-              </p>
-              <h1 class="h1 mb-2">Samuel Zomawia Khiangte</h1>
-              <p class="fs-4 fw-medium mb-3">PhD Researcher in Machine Learning &amp; Biophysics</p>
-              <p class="fs-6 mb-4 text-body-secondary">
-                PhD researcher at IISc Bangalore with 3+ years of experience building deep learning and computer vision
-                pipelines for large-scale scientific datasets. Using TensorFlow, Keras, and JAX, I study topological
-                defects, active matter, cytoskeletal dynamics, and fluid turbulence—bridging statistical physics with
-                real-world diagnostic and engineering tools.
-              </p>
-              <div class="d-grid gap-2 d-sm-flex justify-content-sm-start">
-                <a href="#contact"
-                  class="btn btn-lg px-4 py-2 rounded text-uppercase text-nowrap btn-primary d-inline-flex align-items-center justify-content-center">Get
-                  In Touch</a>
-                <a href="#projects"
-                  class="btn btn-lg px-4 py-2 rounded text-uppercase text-nowrap btn-outline-primary d-inline-flex align-items-center justify-content-center">Research</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-5 col-lg-5">
-            <div class="hero-portrait-frame">
-              <img src="./assets/images/samuel-khiangte.jpg" alt="Photo of Samuel Zomawia Khiangte"
-                class="d-block mx-lg-auto img-fluid hero-portrait-img" width="600" height="600">
-            </div>
-          </div>
-        </div>
-        <div class="hero-video-badge-row" aria-hidden="true">
-          <span class="hero-video-chip">Background: Topological Defects (GNN)</span>
-          <span class="hero-video-chip">Actin Waves (TIRF-SIM)</span>
-        </div>
-      </div>
-    </header>
-    <!-- End of Hero -->
-
-    <!-- Projects & Publications Section -->
-    <section class="bg-body-tertiary" id="projects">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-4 mx-auto text-center">
-          <h2 class="h1 text-uppercase">Research &amp; Projects</h2>
-          <p class="fs-5 text-body-secondary mb-0">
-            Investigating living and soft matter systems through Graph Neural Networks, computer vision, statistical
-            mechanics, and high-resolution microscopy.
-          </p>
-        </div>
-
-        <!-- Project 1 (Top): Graph Neural Networks & Topological Defects -->
-        <div class="p-3 py-6 pb-md-6 mx-auto project-item">
-          <p class="fs-3 fw-medium mb-1">
-            Learning Topological Defect Interactions in Active Fluids using Graph Neural Networks
-          </p>
-          <p class="fs-5 text-body-secondary mb-3">
-            <strong>Samuel Zomawia Khiangte</strong> · Indian Institute of Science (IISc), Bangalore
-          </p>
-          <div class="d-md-flex justify-content-between align-items-center mb-3">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
-              <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2" type="button"
-                data-bs-toggle="collapse" data-bs-target="#project-1" aria-expanded="true" aria-controls="project-1">
-                Summary
-              </button>
-              <a href="https://arxiv.org/pdf/2612.10808" target="_blank" rel="noopener noreferrer"
-                class="btn btn-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                Paper PDF (arXiv:2612.10808)
-              </a>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
-              <span class="project-status-pill">Preprint · arXiv:2612.10808</span>
-            </div>
-          </div>
-          <div class="collapse show" id="project-1">
-            <div class="card card-body fs-6 project-abstract-card p-4">
-              <div class="row g-4 align-items-start">
-                <div class="col-lg-8">
-                  <p>
-                    Topological defects are local patterns that form when the orientation of a material cannot remain
-                    uniform everywhere. To understand this, imagine a group of arrows representing the orientation of
-                    actin filaments in a cell. If the arrows point in different directions across the cell, there can be
-                    points around which their orientation continuously rotates. These points are called topological
-                    defects. They are called <em>topological</em> because the way the arrows wind around them cannot be
-                    removed simply by smoothly changing their orientation. To get rid of a defect, it must interact with
-                    another defect or the structure of the material must change significantly.
-                  </p>
-                  <p>
-                    These defects are particularly interesting when we study the actin cytoskeleton, the network of
-                    protein filaments that helps cells maintain their shape, move and organise their internal structures.
-                    Actin filaments interact with motor proteins such as myosin, which pull on the filaments and
-                    generate forces. This makes the cytoskeleton an active system, where energy is continuously used to
-                    produce motion and rearrange the material. When we describe this system using mathematical models,
-                    we can represent the local orientation of the filaments using a field. Under suitable conditions,
-                    this field can develop different patterns, including asters and saddle-shaped defects. An
-                    inward-pointing aster collects material towards its centre, while an outward-pointing aster pushes
-                    material away from its centre. A saddle is another type of defect where the orientation changes in
-                    a different way around the centre. These structures are not just mathematical features. Similar
-                    patterns are observed in systems involving actin and myosin, and they can help us understand how the
-                    cytoskeleton organises itself.
-                  </p>
-                  <p>
-                    An important question is how these defects interact with one another. In many physical systems,
-                    their motion can be understood by considering interactions between pairs of defects. In other words,
-                    we assume that the effect of one defect on another depends only on the two defects and the distance
-                    between them. However, active systems are more complicated. Each defect can create changes in the
-                    surrounding material, such as flows or regions of higher and lower concentration. These changes can
-                    extend over large distances and influence other nearby defects. This means that the motion of one
-                    defect may depend not only on its closest neighbour but also on the arrangement of several other
-                    defects around it.
-                  </p>
-                  <p>
-                    In this work, I investigate whether interactions between defects in an active system can really be
-                    described using only pairwise interactions, or whether we need to consider the influence of their
-                    surrounding neighbours. I use a mathematical model of a two-dimensional contractile polar fluid,
-                    motivated by the behaviour of actin and myosin in the cell cortex. I first simulate the system and
-                    track how the defects move and interact over time. I then use graph neural networks, a type of
-                    machine learning method, to learn their dynamics directly from these trajectories. I construct two
-                    types of networks. One learns interactions between pairs of defects, while the other can account for
-                    the combined influence of several neighbouring defects.
-                  </p>
-                  <p>
-                    To check that this approach works, I first test it on the well-known XY model, where defects are
-                    expected to interact mainly through pairwise forces. The pairwise network performs well in this case
-                    and reproduces the behaviour of the original simulations. However, when I apply the same approach to
-                    the active fluid, the results are very different. Although the pairwise model can approximately
-                    reproduce the total number of defects at intermediate times, it fails to capture how many of each
-                    type survive and how they are arranged in space. The many-body network, on the other hand, reproduces
-                    these features much more accurately. In particular, I find that an outward-pointing aster moves
-                    towards a nearby saddle more slowly when there are other defects in its surroundings. A model based
-                    only on pairs cannot capture this effect.
-                  </p>
-                  <p>
-                    I also investigate what causes these changes in the interactions. One interesting finding is that
-                    the attraction between asters and saddles becomes weaker as the contractility of the system
-                    increases. I find that the local concentration of material around an inward-pointing aster also
-                    plays an important role. This aster creates a region of high concentration around itself, which can
-                    influence the orientation of the surrounding filaments. I propose that this region creates an
-                    additional push on a nearby saddle, opposing the usual attraction between the two defects. This
-                    provides a possible explanation for why their approach becomes slower.
-                  </p>
-                  <p class="mb-3">
-                    Overall, this work shows that understanding how defects interact requires us to look beyond isolated
-                    pairs, particularly in active systems such as the actin cytoskeleton. The surrounding environment and
-                    the presence of other defects can change how two defects interact. By combining mathematical
-                    modelling with machine learning, I show how we can extract these interactions directly from the
-                    motion of defects, without having to assume their mathematical form in advance. This approach could
-                    also be useful for studying real biological systems, where we can track defects experimentally even
-                    when the underlying equations governing the system are not known.
-                  </p>
-                  <div class="d-flex flex-wrap gap-2">
-                    <span class="skill-badge">Graph Neural Networks</span>
-                    <span class="skill-badge">Topological Defects</span>
-                    <span class="skill-badge">Active Polar Fluid</span>
-                    <span class="skill-badge">JAX / Flax</span>
-                    <span class="skill-badge">Many-Body Interactions</span>
-                  </div>
-                </div>
-                <div class="col-lg-4">
-                  <div class="project-media-figure">
-                    <img src="./seed_46_1.gif" alt="Topological defect dynamics and GNN interaction trajectories">
-                    <p class="small text-body-secondary text-center mt-2 mb-0">
-                      Figure: Defect dynamics and interaction trajectories in the simulated active fluid (Seed 46).
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End of Project 1 -->
-
-        <!-- Project 2 (Second): Actin Waves & Receptor Dynamics in T Cells -->
-        <div class="p-3 py-6 pb-md-6 mx-auto project-item">
-          <p class="fs-3 fw-medium mb-1">
-            Actin waves guide an outward movement of microclusters in the lymphocyte immunological synapse
-          </p>
-          <p class="fs-5 text-body-secondary mb-3">
-            Dey, A., <strong>Khiangte, S.Z.</strong>, Mandal, S. et al. · <em>EMBO Rep</em> 27, 834–852 (2026)
-          </p>
-          <div class="d-md-flex justify-content-between align-items-center mb-3">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
-              <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2" type="button"
-                data-bs-toggle="collapse" data-bs-target="#project-2" aria-expanded="false" aria-controls="project-2">
-                Abstract &amp; Findings
-              </button>
-              <a href="https://doi.org/10.1038/s44319-025-00676-2" target="_blank" rel="noopener noreferrer"
-                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                DOI / Paper
-              </a>
-              <a href="https://timesofindia.indiatimes.com/india/actin-waves-help-t-cells-reuse-key-receptors-iisc-study/articleshow/126581874.cms"
-                target="_blank" rel="noopener noreferrer"
-                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                Times of India
-              </a>
-              <a href="https://phys.org/news/2026-01-actin-wavefronts-cell-receptors-endocytosis.html" target="_blank"
-                rel="noopener noreferrer" class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                Phys.org
-              </a>
-              <a href="./primary_waves.avi" download
-                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                Video (AVI)
-              </a>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
-              <span class="project-status-pill project-status-pill--published">Published · EMBO Reports</span>
-            </div>
-          </div>
-          <div class="collapse" id="project-2">
-            <div class="card card-body fs-6 project-abstract-card p-4">
-              <div class="row g-4 align-items-start">
-                <div class="col-lg-7">
-                  <p>
-                    We investigate the complex cytoskeletal mechanics of the <strong>immunological synapse</strong>—the
-                    contact junction between a T cell and an antigen-presenting cell (APC) that initiates the adaptive
-                    immune response.
-                  </p>
-                  <p>
-                    Using high-resolution <strong>Total Internal Reflection-Structured Illumination Microscopy
-                      (TIRF-SIM)</strong> combined with quantitative tracking and object detection algorithms, we
-                    discovered that roughly 40% of motile T Cell Receptor (TCR) microclusters move anterogradely
-                    (outward) toward the cell boundary, driven by outward-propagating <strong>actin waves</strong>.
-                    This outward movement, mediated by the <strong>Wiskott-Aldrich Syndrome Protein (WASP)</strong>
-                    acting as a molecular tether, allows roughly 50% of antigen receptors to escape degradation at the
-                    synapse center, maintaining receptor homeostasis and prolonging signaling viability.
-                  </p>
-                  <h4 class="h6 text-uppercase text-primary-shahada mt-3">Experimental System</h4>
-                  <ul>
-                    <li><strong>Cells:</strong> Live primary murine T cells (both CD8+ and CD4+) compared against
-                      immortalized Jurkat T cells.</li>
-                    <li><strong>Activation Platform:</strong> Glass-supported lipid bilayers (SLBs) reconstituted with
-                      anti-CD3 and ICAM1 ligands mimicking an antigen-presenting cell.</li>
-                    <li><strong>Imaging:</strong> TIRF-SIM combined with computational tracking to quantify F-actin and
-                      TCR microcluster movements in real time.</li>
-                  </ul>
-                  <h4 class="h6 text-uppercase text-primary-shahada mt-3">Key Findings</h4>
-                  <ul>
-                    <li><strong>Outward TCR Movement:</strong> Unlike Jurkat lines showing predominantly inward flow,
-                      ~40% of motile TCR microclusters in primary T cells move anterogradely toward the periphery.</li>
-                    <li><strong>Novel Actin Waves:</strong> Outward receptor motion is physically driven by
-                      outward-propagating actin waves coexisting with inward retrograde F-actin flow.</li>
-                    <li><strong>Role of WASP:</strong> WASP tethers TCR microclusters to outward actin waves; in
-                      WASP<sup>-/-</sup> T cells, waves still form but receptors slip and fail to move outward.</li>
-                    <li><strong>Signaling Homeostasis:</strong> Sweeping receptors outward protects ~50% of antigen
-                      receptors from endocytosis at the cSMAC, sustaining immune signaling.</li>
-                  </ul>
-                  <div class="d-flex flex-wrap gap-2 mt-3">
-                    <span class="skill-badge">TIRF-SIM</span>
-                    <span class="skill-badge">Cytoskeletal Mechanics</span>
-                    <span class="skill-badge">Primary T Cells</span>
-                    <span class="skill-badge">WASP Pathway</span>
-                  </div>
-                </div>
-                <div class="col-lg-5">
-                  <div class="project-media-figure">
-                    <img src="./primary_waves.gif" alt="TIRF-SIM visualization of propagating actin waves in primary T cells">
-                    <p class="small text-body-secondary text-center mt-2 mb-0">
-                      Figure: Running TIRF-SIM visualization of propagating actin waves in primary T cells.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End of Project 2 -->
-
-        <!-- Project 3 (Third / Last among main papers): Interface Fluctuations -->
-        <div class="p-3 py-6 pb-md-6 mx-auto project-item">
-          <p class="fs-3 fw-medium mb-1">
-            Interface Fluctuations in a Turbulent Binary Fluid using Data-Driven Methods
-          </p>
-          <p class="fs-5 text-body-secondary mb-3">
-            <strong>Samuel Z Khiangte</strong>, Triparna Sanyal, Sumantra Sarkar, Nairita Pal · arXiv:2603.02341 (2026)
-          </p>
-          <div class="d-md-flex justify-content-between align-items-center mb-3">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start flex-wrap">
-              <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2" type="button"
-                data-bs-toggle="collapse" data-bs-target="#project-3" aria-expanded="false" aria-controls="project-3">
-                Abstract
-              </button>
-              <a href="https://doi.org/10.48550/arXiv.2603.02341" target="_blank" rel="noopener noreferrer"
-                class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2">
-                arXiv:2603.02341
-              </a>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
-              <span class="project-status-pill">Preprint · arXiv:2603.02341</span>
-            </div>
-          </div>
-          <div class="collapse" id="project-3">
-            <div class="card card-body fs-6 project-abstract-card p-4">
-              <p>
-                We apply statistical physics and data-driven modeling to analyze out-of-equilibrium <strong>interface
-                  fluctuations in turbulent binary fluids</strong>.
-              </p>
-              <p>
-                By leveraging time-series analysis, signal processing, and machine learning algorithms on large-scale
-                high-performance simulation datasets, we characterize the complex, chaotic interface deformations under
-                intense turbulent shear flows. This approach extracts underlying scaling laws, dynamical parameters, and
-                statistical features of fluid interfaces that are otherwise analytically intractable.
-              </p>
-              <div class="d-flex flex-wrap gap-2">
-                <span class="skill-badge">Time-Series Modeling</span>
-                <span class="skill-badge">Binary Fluids</span>
-                <span class="skill-badge">Turbulence</span>
-                <span class="skill-badge">HPC Simulations</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End of Project 3 -->
-
-        <!-- Pending / Ongoing Work -->
-        <div class="pt-6 pb-2 mx-auto">
-          <h3 class="fs-4 text-uppercase text-primary-shahada mb-0">Ongoing &amp; Pending Work</h3>
-        </div>
-
-        <!-- Project 4: Phase Field Modeling of Epithelial Cells -->
-        <div class="p-3 py-6 pb-md-6 mx-auto project-item">
-          <p class="fs-3 fw-medium mb-1">
-            Phase Field Modeling of Epithelial Cells
-          </p>
-          <p class="fs-5 text-body-secondary mb-3">
-            <strong>Samuel Zomawia Khiangte</strong> · Computational Biophysics &amp; Tissue Mechanics
-          </p>
-          <div class="d-md-flex justify-content-between align-items-center mb-3">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-              <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2" type="button"
-                data-bs-toggle="collapse" data-bs-target="#project-4" aria-expanded="false" aria-controls="project-4">
-                Summary
-              </button>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
-              <span class="project-status-pill">Ongoing</span>
-            </div>
-          </div>
-          <div class="collapse" id="project-4">
-            <div class="card card-body fs-6 project-abstract-card p-4">
-              <div class="row g-4 align-items-start">
-                <div class="col-lg-7">
-                  <p>
-                    <strong>Epithelial Cells:</strong> Epithelial cells form cohesive, tightly packed layers (epithelia)
-                    that line the surfaces of organs, cavities, and blood vessels, acting as protective barriers and
-                    active physical interfaces.
-                  </p>
-                  <p>
-                    <strong>Collective Mechanics:</strong> Epithelial layers exhibit rich collective dynamics, including
-                    liquid-like flows, solid-like jamming transitions, collective wound healing, and
-                    epithelial-to-mesenchymal transitions (EMT) central to cancer metastasis.
-                  </p>
-                  <p>
-                    To model their highly deformable shapes, division, and stress propagation, we implement a
-                    <strong>phase field model</strong>. Rather than explicitly tracking discrete cell boundaries, each
-                    cell is represented by a continuous field variable varying smoothly from 1 (inside the cell) to 0
-                    (outside), naturally handling cell division, collision, and large-scale deformation.
-                  </p>
-                  <div class="d-flex flex-wrap gap-2">
-                    <span class="skill-badge">Phase Field Modeling</span>
-                    <span class="skill-badge">Collective Cell Migration</span>
-                    <span class="skill-badge">Biophysics</span>
-                    <span class="skill-badge">Tissue Dynamics</span>
-                  </div>
-                </div>
-                <div class="col-lg-5">
-                  <div class="project-media-figure">
-                    <img src="./epithelia.gif" alt="Epithelial cell phase field simulation">
-                    <p class="small text-body-secondary text-center mt-2 mb-0">
-                      Figure: Phase field simulation showing deformable epithelial cells.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End of Project 4 -->
-
-        <!-- Project 5: AI-Driven Diagnostics of Rheumatoid Arthritis -->
-        <div class="p-3 py-6 pb-md-6 mx-auto project-item">
-          <p class="fs-3 fw-medium mb-1">
-            AI-Driven Diagnostics of Rheumatoid Arthritis
-          </p>
-          <p class="fs-5 text-body-secondary mb-3">
-            <strong>Samuel Zomawia Khiangte</strong> · Computer Vision &amp; Clinical Decision Support
-          </p>
-          <div class="d-md-flex justify-content-between align-items-center mb-3">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-              <button class="btn btn-outline-primary btn-sm me-md-2 text-uppercase px-4 py-2" type="button"
-                data-bs-toggle="collapse" data-bs-target="#project-5" aria-expanded="false" aria-controls="project-5">
-                Summary
-              </button>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center mt-3 mt-md-0">
-              <span class="project-status-pill">Ongoing</span>
-            </div>
-          </div>
-          <div class="collapse" id="project-5">
-            <div class="card card-body fs-6 project-abstract-card p-4">
-              <p>
-                <strong>Rheumatoid Arthritis (RA):</strong> RA is a chronic systemic autoimmune disease characterized by
-                painful joint inflammation, synovial hypertrophy, and progressive bone and cartilage destruction.
-              </p>
-              <p>
-                <strong>Diagnostics via Cell Image Analysis:</strong> During inflammatory responses, patient immune
-                cells (such as neutrophils and macrophages) display significant alterations in their shape, motility, and
-                cytoskeletal structures. We build automated computer vision and deep learning pipelines (utilizing
-                Convolutional Neural Networks) to analyze high-throughput fluorescence microscopy images of these immune
-                cells. By detecting and classifying sub-micron structural modifications and cell shape distributions, the
-                model delivers quantitative diagnostic predictions for clinical decision support.
-              </p>
-              <div class="d-flex flex-wrap gap-2">
-                <span class="skill-badge">Clinical Diagnostics</span>
-                <span class="skill-badge">Computer Vision</span>
-                <span class="skill-badge">Image Segmentation</span>
-                <span class="skill-badge">Autoimmune Pathophysiology</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End of Project 5 -->
-
-      </div>
-    </section>
-    <!-- End of Projects -->
-
-    <!-- Teaching, Experience, Education & Technical Profile (Shahada Teaching Layout) -->
-    <section class="bg-white" id="teaching">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-6 mx-auto text-center">
-          <h2 class="h1 text-uppercase">Curriculum Vitae &amp; Teaching</h2>
-        </div>
-
-        <div class="px-3 py-6 mx-auto border-bottom">
-          <h3 class="fs-3 text-body-secondary">Graduate Researcher — Machine Learning &amp; Biophysics</h3>
-          <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
-          <ul class="fs-6 text-body-secondary mb-3">
-            <li>Designed and deployed a deep learning pipeline (CNNs + computer vision) to diagnose rheumatoid arthritis
-              from fluorescence microscopy images of immune cells—translating high-dimensional visual data into a
-              clinical decision-support tool.</li>
-            <li>Applied data-driven computational methods to investigate interfacial fluctuations in binary fluid
-              turbulence—a complex time-series modelling problem involving large-scale simulation data
-              (arXiv:2603.02341).</li>
-            <li>Built and evaluated object detection algorithms to characterise a previously undescribed class of
-              cytoskeletal dynamics in T cells, enabling quantitative analysis across large image datasets.</li>
-            <li>Implemented Graph Neural Networks (GNNs) in JAX to model active interaction networks in actin
-              cytoskeleton dynamics and topological defect trajectories (arXiv:2612.10808).</li>
-          </ul>
-          <div class="d-md-flex justify-content-between pt-2">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start pb-3 pb-md-0">
-              <a href="#projects" class="btn btn-outline-primary btn-sm px-4 py-2 text-uppercase">View Projects</a>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center">
-              <div class="px-2 me-md-2 text-uppercase mb-2 mb-md-0">Researcher</div>
-              <div class="px-2 me-md-2 text-uppercase">2023 – Present</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="px-3 py-6 mx-auto border-bottom">
-          <h3 class="fs-3 text-body-secondary">Teaching Assistant — Computational Physics, Biophysics &amp; Mathematics</h3>
-          <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
-          <p class="fs-5">
-            Designed assessments and delivered tutorials for graduate courses in Computational Physics, Biophysics, and
-            Mathematics; mentored students on Python-based scientific computing and machine learning methods.
-          </p>
-          <div class="d-md-flex justify-content-between pt-2">
-            <div class="d-grid gap-2 d-md-flex justify-content-md-start pb-3 pb-md-0">
-              <a href="./CV.md" target="_blank" class="btn btn-outline-primary btn-sm px-4 py-2 text-uppercase">Full CV
-                (Markdown)</a>
-            </div>
-            <div class="d-md-flex justify-content-md-start align-items-center">
-              <div class="px-2 me-md-2 text-uppercase mb-2 mb-md-0">Teaching Assistant</div>
-              <div class="px-2 me-md-2 text-uppercase">2024 – 2025</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="px-3 py-6 mx-auto border-bottom">
-          <h3 class="fs-3 text-body-secondary">MS-PhD in Physical Science (Biological Physics)</h3>
-          <p class="fs-5 text-body-secondary">Indian Institute of Science (IISc), Bangalore</p>
-          <p class="fs-5 mb-2">
-            Focus: Machine Learning, Deep Learning, Computational Physics, Statistical Mechanics, Biological Physics.
-          </p>
-          <div class="d-md-flex justify-content-end">
-            <div class="px-2 me-md-2 text-uppercase">Graduate Degree</div>
-            <div class="px-2 me-md-2 text-uppercase">2021 – Present</div>
-          </div>
-        </div>
-
-        <div class="px-3 py-6 mx-auto border-bottom">
-          <h3 class="fs-3 text-body-secondary">BSc in Physics</h3>
-          <p class="fs-5 text-body-secondary">St. Stephen's College, University of Delhi</p>
-          <div class="d-md-flex justify-content-end">
-            <div class="px-2 me-md-2 text-uppercase">Undergraduate Degree</div>
-            <div class="px-2 me-md-2 text-uppercase">2018 – 2021</div>
-          </div>
-        </div>
-
-        <div class="px-3 py-6 mx-auto">
-          <h3 class="fs-4 text-body-secondary mb-3">Core Technical Profile</h3>
-          <div class="d-flex flex-wrap gap-2">
-            <span class="skill-badge">TensorFlow &amp; Keras</span>
-            <span class="skill-badge">JAX / Flax</span>
-            <span class="skill-badge">CNNs &amp; GNNs</span>
-            <span class="skill-badge">Image Segmentation</span>
-            <span class="skill-badge">Object Detection</span>
-            <span class="skill-badge">Signal Processing</span>
-            <span class="skill-badge">Time Series Analysis</span>
-            <span class="skill-badge">Fluorescence Microscopy CV</span>
-            <span class="skill-badge">OpenCV &amp; NumPy</span>
-            <span class="skill-badge">Python / C++ / Julia</span>
-            <span class="skill-badge">HPC / Cluster Computing</span>
-            <span class="skill-badge">LaTeX &amp; SQL</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End of Teaching & CV -->
-
-    <!-- Interactive Active Matter Simulation Section -->
-    <section class="bg-body-tertiary" id="simulation">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-4 mx-auto text-center">
-          <h2 class="h1 text-uppercase">What is Active Matter?</h2>
-        </div>
-
-        <div class="mx-auto mb-4 fs-5 text-body-secondary">
-          <p>
-            <strong>Active matter</strong> refers to assemblies of individual agents—such as biological cells, bacteria,
-            or synthetic micro-swimmers—that consume energy from their environment or internal stores to generate
-            self-propelled motion. Unlike passive systems governed by classical thermodynamics, active matter is
-            inherently out of thermodynamic equilibrium.
-          </p>
-          <p>
-            This local energy consumption gives rise to spectacular collective phenomena, including flocking, swarming,
-            active phase separation, and the formation of dynamic network structures. In cellular biophysics, active
-            forces drive crucial processes like tissue development, wound healing, and tumor metastasis.
-          </p>
-          <p class="text-body">
-            <strong>Interactive Collective Simulation:</strong> Below is a live simulation modeling these
-            out-of-equilibrium dynamics. The agents align their direction of motion with neighboring particles (alignment
-            rules). When they touch, they form transient physical connections (represented by the purple lines) that
-            simulate cell-cell adhesion forces. Adjust the sliders or click anywhere on the canvas to place or remove
-            obstacles.
-          </p>
-        </div>
-
-        <div class="sim-wrapper">
-          <div class="row g-4 align-items-center" id="sim-controls">
-            <div class="col-lg-8">
-              <canvas id="simulation-canvas"></canvas>
-            </div>
-            <div class="col-lg-4">
-              <h3 class="fs-4 mb-3">Simulation Controls</h3>
-
-              <div class="mb-3">
-                <label for="param-speed" class="form-label d-flex justify-content-between mb-1">
-                  <span>Velocity</span>
-                  <span id="param-speed-val" class="fw-semibold text-primary-shahada">2.0</span>
-                </label>
-                <input type="range" class="form-range sim-range" id="param-speed" min="0.5" max="5.0" step="0.1"
-                  value="2.0">
-              </div>
-
-              <div class="mb-3">
-                <label for="param-alignment" class="form-label d-flex justify-content-between mb-1">
-                  <span>Alignment Force</span>
-                  <span id="param-alignment-val" class="fw-semibold text-primary-shahada">1.5</span>
-                </label>
-                <input type="range" class="form-range sim-range" id="param-alignment" min="0.0" max="4.0" step="0.1"
-                  value="1.5">
-              </div>
-
-              <div class="mb-3">
-                <label for="param-adhesion" class="form-label d-flex justify-content-between mb-1">
-                  <span>Adhesion Strength</span>
-                  <span id="param-adhesion-val" class="fw-semibold text-primary-shahada">2.0</span>
-                </label>
-                <input type="range" class="form-range sim-range" id="param-adhesion" min="0.0" max="5.0" step="0.2"
-                  value="2.0">
-              </div>
-
-              <div class="mb-4">
-                <label for="param-obstacles" class="form-label d-flex justify-content-between mb-1">
-                  <span>Obstacle Count</span>
-                  <span id="param-obstacles-val" class="fw-semibold text-primary-shahada">4</span>
-                </label>
-                <input type="range" class="form-range sim-range" id="param-obstacles" min="0" max="10" step="1" value="4">
-              </div>
-
-              <button id="btn-reset-sim" class="btn btn-primary w-100 text-uppercase">
-                Reset Simulation
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End of Interactive Simulation -->
-
-    <!-- News, Conferences & Video Presentation Section (Shahada News Layout) -->
-    <section class="bg-white" id="news">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-4 text-center">
-          <h2 class="h1 text-uppercase">News, Talks &amp; Conferences</h2>
-        </div>
-
-        <!-- Research Video Presentation -->
-        <div class="p-4 mb-5 rounded-3 bg-body-tertiary border-shahada">
-          <div class="row g-4 align-items-center">
-            <div class="col-md-6">
-              <span class="project-status-pill mb-2">Video Presentation</span>
-              <h3 class="fs-4 mt-2">Research Presentation: Machine Learning &amp; Biophysics</h3>
-              <p class="text-body-secondary">
-                A video overview of my research combining deep learning (GNNs, CNNs) and physics-based models (active
-                matter, phase fields) to analyze cellular systems, active matter collectives, and fluid turbulence at the
-                Indian Institute of Science (IISc).
-              </p>
-              <a href="https://www.youtube.com/watch?v=_g3hDu3ad7Q&t=3s" target="_blank" rel="noopener noreferrer"
-                class="btn btn-primary btn-sm text-uppercase px-4 py-2">
-                Watch on YouTube
-              </a>
-            </div>
-            <div class="col-md-6">
-              <div class="ratio ratio-16x9 rounded overflow-hidden border-shahada">
-                <iframe src="https://www.youtube.com/embed/_g3hDu3ad7Q?start=3"
-                  title="Research Presentation: Machine Learning & Biophysics"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowfullscreen></iframe>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Media Coverage Cards -->
-        <div class="row g-4 mb-5">
-          <div class="col-md-6">
-            <a href="https://timesofindia.indiatimes.com/india/actin-waves-help-t-cells-reuse-key-receptors-iisc-study/articleshow/126581874.cms"
-              target="_blank" rel="noopener noreferrer" class="text-decoration-none text-reset d-block h-100">
-              <div class="media-feature-card h-100">
-                <img src="./news_screenshot_1.png" alt="Times of India article screenshot" class="news-thumb-img">
-                <div class="p-4">
-                  <span class="project-status-pill mb-2">Times of India</span>
-                  <h3 class="fs-5 mt-2">Actin waves help T-cells reuse key receptors: IISc study</h3>
-                  <p class="text-body-secondary mb-0">
-                    Coverage in the Times of India highlighting how cytoskeletal wavefronts maintain lymphocyte
-                    receptor signaling.
-                  </p>
-                </div>
-              </div>
-            </a>
-          </div>
-          <div class="col-md-6">
-            <a href="https://phys.org/news/2026-01-actin-wavefronts-cell-receptors-endocytosis.html" target="_blank"
-              rel="noopener noreferrer" class="text-decoration-none text-reset d-block h-100">
-              <div class="media-feature-card h-100">
-                <img src="./news_screenshot_2.png" alt="Phys.org article screenshot" class="news-thumb-img">
-                <div class="p-4">
-                  <span class="project-status-pill mb-2">Phys.org</span>
-                  <h3 class="fs-5 mt-2">Actin wavefronts guide cell receptors to escape endocytosis</h3>
-                  <p class="text-body-secondary mb-0">
-                    Feature in Phys.org detailing the biophysical mechanism of T-cell receptor synapse homeostasis.
-                  </p>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- News & Conference Timeline Rows (Shahada Style) -->
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <a class="text-body-secondary text-decoration-none fs-5" href="https://arxiv.org/pdf/2612.10808"
-            target="_blank" rel="noopener noreferrer">
-            Preprint posted: Learning Topological Defect Interactions in Active Fluids using Graph Neural Networks
-            (arXiv:2612.10808)
-          </a>
-          <div class="text-uppercase pt-3 pt-md-0">2026</div>
-        </div>
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <a class="text-body-secondary text-decoration-none fs-5" href="https://doi.org/10.48550/arXiv.2603.02341"
-            target="_blank" rel="noopener noreferrer">
-            Preprint posted: Interface Fluctuations in a Turbulent Binary Fluid using Data-Driven Methods
-            (arXiv:2603.02341)
-          </a>
-          <div class="text-uppercase pt-3 pt-md-0">Mar 2026</div>
-        </div>
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <a class="text-body-secondary text-decoration-none fs-5" href="https://doi.org/10.1038/s44319-025-00676-2"
-            target="_blank" rel="noopener noreferrer">
-            Published in EMBO Reports (Vol. 27, 834–852): Actin waves guide outward microcluster movement in T cells
-          </a>
-          <div class="text-uppercase pt-3 pt-md-0">Jan 2026</div>
-        </div>
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <span class="text-body-secondary fs-5">
-            CompFlu — Annual Meeting of Complex Fluids and Soft Matter (Event Organiser &amp; Presenter, IISc Bangalore)
-          </span>
-          <div class="text-uppercase pt-3 pt-md-0">2025</div>
-        </div>
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <span class="text-body-secondary fs-5">
-            Frontiers in Nonequilibrium Statistical Mechanics (Poster Presentation, IMSC Chennai)
-          </span>
-          <div class="text-uppercase pt-3 pt-md-0">2025</div>
-        </div>
-      </div>
-    </section>
-    <!-- End of News -->
-
-    <!-- Affiliations & Beyond the Lab (Shahada Affiliations Layout) -->
-    <section class="bg-body-tertiary" id="affiliations">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-4 text-center">
-          <h2 class="h1 text-uppercase">Affiliations &amp; Beyond the Lab</h2>
-          <p class="fs-5 text-body-secondary mb-0">
-            Academic affiliations, community leadership, and musical pursuits outside research.
-          </p>
-        </div>
-
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <p class="fs-5 mb-0 pb-3 pb-md-0">
-            <strong>Indian Institute of Science (IISc), Bangalore</strong> — MS-PhD Researcher, Biological Physics
-          </p>
-          <span class="text-uppercase">2021 – Present</span>
-        </div>
-
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <div class="mb-0 pb-3 pb-md-0">
-            <p class="fs-5 mb-2">
-              <strong>Music — Piano &amp; Choir Conducting</strong>
-            </p>
-            <div class="d-flex flex-wrap gap-2">
-              <a href="https://www.youtube.com/watch?v=0ogep74y5Ys" target="_blank" rel="noopener noreferrer"
-                class="btn btn-outline-primary btn-sm text-uppercase px-3">
-                Choir Conducting (Video 1)
-              </a>
-              <a href="https://www.youtube.com/watch?v=sEkLnteYNXI" target="_blank" rel="noopener noreferrer"
-                class="btn btn-outline-primary btn-sm text-uppercase px-3">
-                Choir Conducting (Video 2)
-              </a>
-            </div>
-          </div>
-          <span class="text-uppercase">Music</span>
-        </div>
-
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <p class="fs-5 mb-0 pb-3 pb-md-0">
-            <strong>Kristian Thalai Pawl (KTP) Church Youth Group</strong> — Treasurer
-          </p>
-          <span class="text-uppercase">Youth Group</span>
-        </div>
-
-        <div class="border-bottom d-md-flex align-items-center justify-content-between p-4 py-md-7">
-          <p class="fs-5 mb-0 pb-3 pb-md-0">
-            <strong>Bangalore Mizo Association</strong> — Section Secretary (Serving the Mizo community in Bangalore
-            through welfare and organization)
-          </p>
-          <span class="text-uppercase">Community Welfare</span>
-        </div>
-      </div>
-    </section>
-    <!-- End of Affiliations -->
-
-    <!-- Contact Section (Shahada Contact Layout) -->
-    <section class="bg-white" id="contact">
-      <div class="container col-xxl-8 px-6 py-8 py-lg-10">
-        <div class="p-3 pb-md-6 text-center">
-          <h2 class="h1 text-uppercase">Contact</h2>
-          <p class="fs-5 text-body-secondary mb-0">
-            Bangalore, India · Indian Institute of Science (IISc)
-          </p>
-        </div>
-        <div class="p-3 pb-md-4 text-center d-flex flex-wrap justify-content-center gap-4">
-          <a href="mailto:samuelk@iisc.ac.in" class="fs-4 text-body-secondary text-decoration-none contact-link-item">
-            <img src="./assets/images/envelope-square.svg" alt="Email">
-            <span>Email</span>
-          </a>
-          <a href="https://linkedin.com/in/samuel-khiangte" target="_blank" rel="noopener noreferrer"
-            class="fs-4 text-body-secondary text-decoration-none contact-link-item">
-            <img src="./assets/images/linkedin-original.svg" alt="LinkedIn">
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://github.com/SamuelKhiangte" target="_blank" rel="noopener noreferrer"
-            class="fs-4 text-body-secondary text-decoration-none contact-link-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#6f42c1" stroke-width="1.8" stroke-linecap="round"
-              stroke-linejoin="round" aria-hidden="true">
-              <path
-                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer"
-            class="fs-4 text-body-secondary text-decoration-none contact-link-item">
-            <img src="./assets/images/academia-square.svg" alt="Google Scholar">
-            <span>Google Scholar</span>
-          </a>
-          <a href="https://arxiv.org/pdf/2612.10808" target="_blank" rel="noopener noreferrer"
-            class="fs-4 text-body-secondary text-decoration-none contact-link-item">
-            <img src="./assets/images/researchgate.svg" alt="Latest Preprint">
-            <span>Latest Preprint</span>
-          </a>
-        </div>
-      </div>
-    </section>
-    <!-- End of Contact -->
-
-  </main>
-
-  <!-- Footer (Shahada Template) -->
-  <div class="bg-body-secondary">
-    <footer class="py-3 my-6">
-      <div class="border-bottom">
-        <div class="container mt-auto">
-          <ul class="nav justify-content-center pb-3 mb-3">
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#projects">Projects</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#teaching">CV &amp; Teaching</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#simulation">Simulation</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#news">News</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#affiliations">Affiliations</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link px-3 text-body-secondary fs-5" href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="container mt-auto pt-4">
-        <p class="text-center text-body-secondary mb-1">
-          &copy; 2026 Samuel Zomawia Khiangte. All rights reserved.
-        </p>
-        <p class="text-center text-body-secondary small mb-0">
-          Based on the <a class="text-decoration-none"
-            href="https://github.com/avicndugu/jekyll-shahada-theme" target="_blank" rel="noopener noreferrer">Shahada
-            Academic Theme</a> · Hosted on GitHub Pages
-        </p>
-      </div>
-    </footer>
-  </div>
-
-  <script src="./js/vendor/bootstrap.bundle.min.js"></script>
-  <script src="./simulation.js"></script>
+    <script src="./js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./simulation.js"></script>
 </body>
 
 </html>
